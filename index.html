@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio Profissional</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400..700&amp;display=swap">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono&amp;display=swap">
+
+</head>
+<body>
+    <!-- Cabeçalho e navegação -->
+    <header> 
+        <h1> Bryan Moraes </h1>
+
+        <nav> 
+            <a href="#inicio"> Início </a>
+            <a href="#sobre-mim"> Sobre mim </a>
+            <a href="#competencias"> Competências </a>
+            <a href="#projetos"> Projetos </a>
+            <a href="#contato"> Contato </a>
+        </nav>
+    </header>
+
+
+    <!-- Apresentação inicial -->
+    <section id="inicio">
+        <div> 
+            <h2> Estudante de ADS | Desenvolvimento de Software </h2>
+            <p> Explorando a tecnologia e transformando ideias em projetos reais. </p>
+            <a href="#projetos"> Conheça meus projetos </a>
+        </div>
+        <img src="imagens/foto-profissional.jpeg" alt="Retrato do Bryan Moraes">
+    </section>
+    
+    <!-- Sobre mim e formação acadêmica -->
+    <section id="sobre-mim">
+        <h2> Sobre mim </h2>
+        <p> 
+            Sou estudante de Análise e Desenvolvimento de Sistemas, movido pela curiosidade e pelo desejo de compreender como a tecnologia funciona. 
+            Tenho interesse em desenvolvimento de software e resolução de problemas, buscando aprimorar meus conhecimentos por meio de projetos práticos, 
+            novos desafios e aprendizado contínuo.
+        </p>
+        <h3> Formação acadêmica </h3>
+        <ul>
+            <li> <strong> Curso: </strong> Análise e Desenvolvimento de Sistemas </li>
+            <li> <strong> Instituição: </strong> Centro Universitário Nossa Senhora do Patrocínio (CEUNSP) </li>
+            <li> <strong> Período atual: </strong> 2º semestre </li>
+            <li> <strong> Previsão de conclusão: </strong> dezembro de 2027 </li>
+        </ul>
+    </section>
+    
+    <!-- Competências -->
+    <section id="competencias">
+        <h2> Competências </h2>
+        <div class="painel-competencias">
+            <div class="grupo-competencias"> 
+                <h3> Conhecimentos aplicados </h3>
+                <ul>
+                    <li> <img src="imagens/icones/logo-python.jpeg" alt=""> Python </li>
+                    <li> <img src="imagens/icones/logo-js.jpeg" alt=""> JavaScript </li>
+                    <li> <img src="imagens/icones/logo-html.png" alt=""> HTML </li>
+                    <li> <img src="imagens/icones/logo-c.png" alt=""> C </li>
+                    <li> <img src="imagens/icones/logo-sql.jpeg" alt=""> SQL </li>
+                </ul>
+            </div>
+
+            <div class="grupo-competencias"> 
+                <h3> Em desenvolvimento </h3>
+                <ul>
+                    <li> <img src="imagens/icones/logo-css.png" alt=""> CSS </li>
+                    <li> <img src="imagens/icones/logo-git.png" alt=""> Git </li>
+                </ul>
+            </div>
+
+            <div class="grupo-competencias"> 
+                <h3> Ferramentas de desenvolvimento </h3>
+                <ul> 
+                    <li> <img src="imagens/icones/logo-vscode.jpeg" alt=""> Visual Studio Code </li>
+                    <li> <img src="imagens/icones/logo-github.png" alt=""> GitHub </li>
+                    <li> <img src="imagens/icones/logo-colab.png" alt=""> Google Colab </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Projetos -->
+    <section id="projetos">
+        <h2> Projetos </h2>
+        <p> Conheça alguns projetos acadêmicos e pessoais que representam meu aprendizado e minha evolução como desenvolvedor. </p>
+
+        <details>
+            <summary>
+                <h3> Organizador de Estudos </h3>
+                <span>Projeto acadêmico em grupo <span class="ponto">·</span> 2026</span>
+                <span> Aplicação web desenvolvida para auxiliar estudantes no cadastro, na organização e no acompanhamento de tarefas acadêmicas. </span>
+            </summary>
+            <div class="conteudo-projeto">
+                <div class="carrossel-projeto">
+                    <div class="area-capturas"> 
+                        <img src="imagens/projetos/organizador-cadastro.png" alt="Formulário de cadastro de tarefas por disciplina">
+                        <img src="imagens/projetos/organizador-tarefas.png" alt="Lista de tarefas acadêmicas com uma pendente e outra concluída" hidden>
+                        <img src="imagens/projetos/organizador-ajuda.png" alt="Página de ajuda com instruções para cadastrar e concluir tarefas" hidden>
+                    </div>
+                    <div class="botoes-carrossel">
+                        <button id="anterior" type="button"> Anterior </button>
+                        <button id="proxima" type="button"> Próxima </button>
+                    </div>
+                </div>
+                <div>
+                    <h4> Contexto do projeto: </h4>
+                    <p> Desenvolvido em grupo na disciplina de Desenvolvimento de Front-End para Web, com o objetivo de facilitar a organização das atividades acadêmicas. </p>
+        
+                    <h4> Solução desenvolvida: </h4>
+                    <p> O sistema permite cadastrar tarefas por disciplina, consultar atividades pendentes e marcá-las como concluídas. A versão acadêmica mantém as informações durante o uso da página, sem persistência após o recarregamento. </p>
+        
+                    <h4> Tecnologias: </h4>
+                    <ul>
+                        <li> HTML </li>
+                        <li> CSS </li>
+                        <li> JavaScript </li>
+                    </ul>
+        
+                    <h4> Minha contribuição: </h4>
+                    <p> Propus a ideia do projeto, defini seu funcionamento, participei da construção da estrutura HTML e fui responsável por toda a implementação em JavaScript. </p>
+        
+                    <h4> Aprendizados: </h4>
+                    <p> Aprimorei meus conhecimentos em manipulação do DOM, tratamento de eventos, validação de formulários, identificação de erros e integração entre HTML e JavaScript, além de desenvolver práticas de testes e documentação. </p>
+                </div>
+            </div>
+        </details>
+
+        <details>
+            <summary>
+                <h3> Painel do Mestre </h3>
+                <span> Projeto pessoal <span class="ponto">·</span> Protótipo em desenvolvimento <span class="ponto">·</span> 2026 </span>
+                <span> Ferramenta web desenvolvida para auxiliar na organização e no gerenciamento de sessões de RPG de mesa. </span>
+            </summary>
+            <div class="conteudo-projeto">
+                <div>
+                    <img src="imagens/projetos/painel-central.png" alt="Central do Painel do Mestre com navegação por abas e relógio da sessão">
+                    <img src="imagens/projetos/painel-preparacao.png" alt="Tela de preparação da missão com formulário e lista de NPCs">
+                </div>
+                <div>
+                    <h4> Contexto do projeto: </h4>
+                    <p> O projeto surgiu da necessidade de centralizar informações e facilitar o gerenciamento de tempo, personagens e acontecimentos durante sessões de RPG de mesa. </p>
+        
+                    <h4> Solução desenvolvida: </h4>
+                    <p> O protótipo atual possui navegação interna por abas, um relógio com avanço manual e armazenamento local do horário, permitindo recuperá-lo após o recarregamento da página. O projeto está em desenvolvimento e prevê a integração de novos módulos de gerenciamento. </p>
+        
+                    <h4> Tecnologias: </h4>
+                    <ul>
+                        <li> HTML </li>
+                        <li> CSS </li>
+                        <li> JavaScript </li>
+                    </ul>
+        
+                    <h4> Minha contribuição: </h4>
+                    <p> Responsável pela idealização, planejamento, documentação e desenvolvimento do projeto, utilizando inteligência artificial como ferramenta de aprendizado, orientação e revisão de código. </p>
+        
+                    <h4> Aprendizados: </h4>
+                    <p> Desenvolvi conhecimentos em navegação dinâmica, manipulação do DOM, tratamento de eventos, funções e persistência de dados com LocalStorage. Os conhecimentos adquiridos também foram aplicados no desenvolvimento do Organizador de Estudos. </p>
+                </div>
+            </div>
+        </details>
+        
+        <details>
+            <summary>
+                <h3> Sistema de Cadastro e Análise de Dados em Python </h3>
+                <span> Projeto pessoal de aprendizado <span class="ponto">·</span> Versão inicial concluída </span>
+                <span> Aplicação em Python executada pelo terminal, desenvolvida para cadastrar, organizar e analisar dados numéricos.</span>
+            </summary>
+            <div class="conteudo-projeto">
+                <div>
+                    <img src="imagens/projetos/python-menu.png" alt="Menu principal do sistema Python com as opções disponíveis no terminal">
+                    <img src="imagens/projetos/python-analise.png" alt="Resultado da análise numérica no terminal, com soma, média, valores extremos e classificação dos números">
+                </div>
+                <div>
+                    <h4> Contexto do projeto: </h4>
+                    <p> Desenvolvido a partir de conteúdos e exercícios acadêmicos, com o objetivo de consolidar meus conhecimentos em Python e reunir diferentes conceitos de programação em uma única aplicação. Foi meu primeiro projeto desenvolvido no Visual Studio Code. </p>
+        
+                    <h4> Solução desenvolvida: </h4>
+                    <p> O sistema permite cadastrar, visualizar, ordenar, buscar e remover valores numéricos, além de realizar análises como soma, média, maior e menor valor e classificação de números inteiros pares, ímpares e não inteiros. </p>
+        
+                    <h4> Tecnologias: </h4>
+                    <ul>
+                        <li> Python </li>
+                    </ul>
+        
+                    <h4> Minha contribuição: </h4>
+                    <p> Reuni conteúdos e exercícios acadêmicos em um projeto individual, sendo responsável pelo planejamento, desenvolvimento e documentação do sistema. Utilizei inteligência artificial como apoio na elaboração do desafio, no esclarecimento de dúvidas e na resolução de erros durante minha adaptação ao Visual Studio Code. </p>
+        
+                    <h4> Aprendizados: </h4>
+                    <p> Reforcei meus conhecimentos em funções, listas, dicionários, ordenação de dados, tratamento de exceções e validação de entradas, além de adquirir experiência com o Visual Studio Code e a documentação de projetos no GitHub. </p>
+        
+                    <h4> Link do repositório: </h4>
+                    <a class="link-repositorio" href="https://github.com/Mory4n/sistema-analise-dados-python" target="_blank" rel="noopener">
+                        Repositório (GitHub)
+                    </a>
+                </div>
+            </div>
+        </details>
+    </section>
+    
+    <!-- Contato -->
+    <section id="contato">
+        <h2> Contato </h2>
+        <p> Estou em busca de novas oportunidades para aprender, contribuir e crescer profissionalmente. </p>
+        <a href="mailto:bryan.moraes.dev@gmail.com"> E-mail </a>
+        <a href="https://www.linkedin.com/in/bryan-moraes/" target="_blank" rel="noopener"> LinkedIn </a>
+        <a href="https://github.com/Mory4n" target="_blank" rel="noopener"> GitHub </a>
+    </section>
+
+
+
+
+
+
+
+    <script src="script.js"> </script>
+</body>
+</html>
