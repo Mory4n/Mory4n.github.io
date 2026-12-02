@@ -4,6 +4,10 @@ Portfólio desenvolvido para apresentar minha trajetória acadêmica, minhas com
 
 O projeto surgiu na disciplina de Design Profissional do Centro Universitário Nossa Senhora do Patrocínio (CEUNSP), em 2026, com a proposta de construir uma presença profissional na web que continue útil após a avaliação acadêmica.
 
+## Acesse o portfólio
+
+[Visualizar o portfólio online](https://mory4n.github.io/)
+
 ## Funcionalidades
 
 - Página única com navegação interna entre as seções Início, Sobre mim, Competências, Projetos e Contato.
